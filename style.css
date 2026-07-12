@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("/Images/IMG-20260710-WA0013.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+form {
+    width: 21%;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.45);
+    padding: 40px 10px 15px 10px;
+    border-radius: 0px;
+
+}
+
+form input {
+    padding: 8px 33px;
+    font-size: 14px;
+    color: black;
+    outline: none;
+    border: none;
+    border-radius: 0px;
+    border: none;
+}
+
+.forgot {
+    width: 90%;
+    text-align: left;
+    font-size: 12px;
+    color: white;
+}
+
+form h1 {
+    color: white;
+    font-size: 30px;
+}
+
+form p {
+    color: white;
+}
+
+.dont {
+    color: white;
+    font-size: 12px;
+}
+
+.but {
+    padding: 8px 100px;
+    font-size: 14px;
+    background-color: blue;
+    color: white;
+}
+
+.but:hover {
+    background: pink;
+}
+
+.face {
+    padding: 5px 19px;
+    font-size: 14px;
+    background-color: rgb(3, 72, 141);
+    color: white;
+    margin-top: 0%;
+    border: none;
+}
+
+.insta {
+    padding: 5px 19px;
+    font-size: 14px;
+    background-color: rgb(230, 31, 64);
+    color: white;
+    border: none;
+}
+
+.orl {
+    margin-bottom: 0%;
+}
+
+.face:hover {
+    background: red;
+}
+
+.insta:hover {
+    background: blue;
+}
+
+.but {
+    flex: 1;
+    display: flex;
+    gap: 6px;
+    cursor: pointer;
+    border: none;
+}
